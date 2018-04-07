@@ -36,7 +36,11 @@ docker run \
   --publish 5432:5432 postgres:alpine
 ```
 
-## Deploy to an Heroku dyno
+## Deploy to an Heroku dyno (Automatic)
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BerkhanBerkdemir/redirectails/tree/master)
+
+## Deploy to an Heroku dyno (Manual)
 
 ### Prerequisite
 
