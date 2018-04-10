@@ -6,13 +6,16 @@ Before you set your development environment make sure you have at least Ruby 2.3
 
 ```shell
 export RAILS_ENV=development \
-  NAME=Admin PASSWORD=secretpassw0rd \
   DATABASE_URL="postgres://redirectails:secretpassw0rd@localhost/" # Make sure you don't assign database name with URL
 bundle # If it doesn't work, run with sudo
 bin/rails db:setup
 ```
 
-> Name and Password for admin dashboard's http authentication. You have to have.
+### Default login details
+
+| Role  | Username | Password       |
+| ----- | -------- | -------------- |
+| Admin | admin    | secretpassw0rd |
 
 ### Using Docker as a PostgreSQL database
 
@@ -108,8 +111,6 @@ When you run this command, you don't need to worry about assign or create an env
 
 ```shell
 heroku config:set RAILS_ENV=production --app [APP]
-heroku config:set NAME=Admin --app [APP]
-heroku config:set PASSWORD=secretpassw0rd --app [APP]
 heroku config --app [APP] # You can see your environment variables
 ```
 
