@@ -2,13 +2,17 @@
 
 Before you set your development environment make sure you have at least Ruby 2.3. We didn't test RedirecTails under Ruby version 2.3.
 
-## Create development environment
+## Clone the repository
 
 ```shell
-export RAILS_ENV=development \
-  DATABASE_URL="postgres://redirectails:secretpassw0rd@localhost/" # Make sure you don't assign database name with URL
-bundle # If it doesn't work, run with sudo
-bin/rails db:setup
+git clone git@github.com:BerkhanBerkdemir/redirectails.git
+cd redirectails
+```
+
+## Initialize the development environment
+
+```shell
+docker-compose up -d
 ```
 
 ### Default login details
@@ -17,28 +21,6 @@ bin/rails db:setup
 | ----- | -------- | -------------- |
 | Admin | admin    | secretpassw0rd |
 
-### Using Docker as a PostgreSQL database
-
-| PostgreSQL version | tag          |
-| ------------------ | ------------ |
-| 10                 | `alpine`     |
-| 9.6                | `9-alpine`   |
-| 9.5                | `9.5-alpine` |
-| 9.4                | `9.4-alpine` |
-| 9.3                | `9.3-alpine` |
-
-> According to [the official postgres container](https://hub.docker.com/_/postgres/)
-
-```shell
-docker run \
-  --name redirectails-postgres \
-  --env POSTGRES_USER=redirectails \
-  --env POSTGRES_PASSWORD=secretpassw0rd \
-  --env POSTGRES_DB=redirectails_development \
-  --detach \
-  --publish 5432:5432 postgres:alpine
-```
-
-## Deploy to an Heroku dyno
+#### Extra: Deploy to an Heroku dyno
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BerkhanBerkdemir/redirectails/tree/master)
