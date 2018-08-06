@@ -1,1 +1,2 @@
-Copyright 2018, Berkhan Berkdemir and the [RedirecTails](https://github.com/BerkhanBerkdemir/redirectails) contributors
+[[Home]] | [Issues](https://github.com/BerkhanBerkdemir/redirectails/issues)  
+Copyright &copy; 2018 Berkhan Berkdemir All Rights Reserved.
